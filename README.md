@@ -19,9 +19,23 @@ I have been developing power electronics projects for more than 15 years, from i
       <b>C#</b> · Windows · Turkish and English
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/firatdeveci/MHS5200A-Studio"><img src="https://raw.githubusercontent.com/firatdeveci/MHS5200A-Studio/main/docs/images/en/signal-control.png" alt="MHS5200A Studio" /></a>
+      <h4><a href="https://github.com/firatdeveci/MHS5200A-Studio">MHS5200A Studio</a></h4>
+      Controls MHS-5200A signal generators: two channels, sweep and pulse, waveform editor and XY drawing on an oscilloscope.<br /><br />
+      <b>C#</b> · Windows · Turkish and English
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/firatdeveci/UNI-T-UTL821x-PC-Program"><img src="https://raw.githubusercontent.com/firatdeveci/UNI-T-UTL821x-PC-Program/main/docs/dark-theme.png" alt="UNI-T UTL821x+ PC Program" /></a>
+      <h4><a href="https://github.com/firatdeveci/UNI-T-UTL821x-PC-Program">UNI-T UTL821x+ PC Program</a></h4>
+      Controls UNI-T UTL8211+ and UTL8212+ electronic loads: constant load, loading, battery and list tests with live graphs.<br /><br />
+      <b>C#</b> · Windows · Turkish and English
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/firatdeveci/UNI-T-UTL8212-PC-Program"><img src="https://raw.githubusercontent.com/firatdeveci/UNI-T-UTL8212-PC-Program/main/PCProgram.png" alt="UNI-T UTL8212+ PC Program" /></a>
       <h4><a href="https://github.com/firatdeveci/UNI-T-UTL8212-PC-Program">UNI-T UTL8212+ PC Program</a></h4>
-      Controls the UNI-T UTL8212+ electronic load from the PC and draws load voltage/current graphs.<br /><br />
+      The earlier program for the UNI-T UTL8212+ electronic load, with load voltage/current graphs.<br /><br />
       <b>C#</b> · Windows
     </td>
   </tr>
