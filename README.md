@@ -1,13 +1,40 @@
 <h1 align="center">Hi 👋, I'm Fırat Deveci</h1>
 <h3 align="center">Power Electronics System Architect</h3>
 
-- 📝 I regularly write articles on <a href="https://www.firatdeveci.com/" target="_blank" rel="noreferrer noopener">firatdeveci.com</a>
+<p align="center">
+  <a href="https://www.firatdeveci.com/"><img src="https://img.shields.io/badge/Website-firatdeveci.com-952012?style=for-the-badge" alt="Website: firatdeveci.com" /></a>
+  <a href="mailto:info@firatdeveci.com"><img src="https://img.shields.io/badge/E--mail-info%40firatdeveci.com-30363d?style=for-the-badge" alt="E-mail: info@firatdeveci.com" /></a>
+</p>
 
-- 📫 You can reach me using an e-mail: **info@firatdeveci.com**
+I have been developing power electronics projects for more than 15 years, from industrial systems to consumer electronics. I like lean designs, and I am never sure until I have measured it.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a>
+### 🌐 On My Website
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=firatdeveci&show_icons=true&locale=en" alt="firatdeveci" /></p>
+I have been writing about power electronics and hardware design at **[firatdeveci.com](https://www.firatdeveci.com/)** since 2014 (in Turkish).
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=firatdeveci&label=Profile%20views&color=0e75b6&style=flat" alt="firatdeveci" /> </p>
+- 📝 **[Articles](https://www.firatdeveci.com/)**: converter designs, EMC tests, measurement, microcontrollers and Nixie clocks
+- 🧮 **[Calculators](https://www.firatdeveci.com/hesaplayicilar/)**: resistor, low-pass filter, NTC-PTC, EMI filter and more
+- 📚 **[Programs and Books](https://www.firatdeveci.com/programlar-kitaplar/)**: software and e-books I share
+- 💬 **[Contact](https://www.firatdeveci.com/iletisim/)**: projects and consultancy
+
+### 🔧 Projects
+
+| Project | What It Is | Language |
+| --- | --- | --- |
+| **[PetitModbus](https://github.com/firatdeveci/PetitModbus)** | Tiny Modbus RTU slave library for small microcontrollers | C |
+| **[UNI-T UTL8212+ PC Program](https://github.com/firatdeveci/UNI-T-UTL8212-PC-Program)** | PC control program with graphs for the UNI-T UTL8212+ electronic load | C# |
+| **[Serial Port Terminal](https://github.com/firatdeveci/Serial-Port-Terminal)** | Serial port terminal for the PC | C# |
+| **[Puya PY32F002A Demo](https://github.com/firatdeveci/Puya_PY32F002A_Demo)** | Example code for the Puya PY32F002A with cocoOS RTOS | C |
+
+### 🛠️ Languages and Tools
+
+<p>
+  <img src="https://img.shields.io/badge/C-30363d?style=for-the-badge" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-30363d?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/Arduino-30363d?style=for-the-badge" alt="Arduino" />
+  <img src="https://img.shields.io/badge/MATLAB-30363d?style=for-the-badge" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/Illustrator-30363d?style=for-the-badge" alt="Adobe Illustrator" />
+</p>
+
+<p><img src="https://komarev.com/ghpvc/?username=firatdeveci&label=Profile%20views&color=952012&style=flat" alt="Profile views" /></p>
