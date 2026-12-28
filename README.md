@@ -21,6 +21,7 @@ I have been writing about power electronics and hardware design at **[firatdevec
 
 | Project | What It Is | Language |
 | --- | --- | --- |
+| **[Rigol DHO1104 Power Analyzer](https://github.com/firatdeveci/Rigol-DHO1104-Power-Analyzer)** | Power quality, harmonics, FFT, efficiency and 3-phase power with a Rigol DHO1104 oscilloscope | C# |
 | **[PetitModbus](https://github.com/firatdeveci/PetitModbus)** | Tiny Modbus RTU slave library for small microcontrollers | C |
 | **[UNI-T UTL8212+ PC Program](https://github.com/firatdeveci/UNI-T-UTL8212-PC-Program)** | PC control program with graphs for the UNI-T UTL8212+ electronic load | C# |
 | **[Serial Port Terminal](https://github.com/firatdeveci/Serial-Port-Terminal)** | Serial port terminal for the PC | C# |
